@@ -68,6 +68,8 @@ https://videotourl.com/videos/1783229232939-59b78877-33e7-4db2-afb6-c43152fc998b
 
 https://mp3tourl.com/audio/1794734001429-868380c9-8d82-4347-be14-b6fdf64cd4b8.mp3
 
+https://videotourl.com/videos/1797150837806-9e427e5e-bc17-4fbe-b735-d6468b5f688b.mp4
+
 다큐채널
 
 기본
@@ -89,8 +91,8 @@ https://mp3tourl.com/audio/1792205901230-7625d961-1ab1-4cf7-aa7c-24ba149e771d.mp
 
 2차
 
-https://mp3tourl.com/audio/1794733965447-5ebbae2f-69c8-4390-8388-9701875a71ea.mp3
 
+https://mp3tourl.com/audio/1792205901230-7625d961-1ab1-4cf7-aa7c-24ba149e771d.mp3
 
 
 https://videotourl.com/videos/1787131750219-dd8ca749-cbb7-4ca7-850b-dd04a1a61570.mp4
